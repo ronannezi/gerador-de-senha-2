@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f23, #1a1a3d);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  border-radius: 20px;
+  padding: 40px 35px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00ffcc;
+  font-size: 2.4rem;
+}
+
+.password-display {
+  background: #1a1a2e;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 1.55rem;
+  text-align: center;
+  margin-bottom: 15px;
+  min-height: 72px;
+  border: 2px solid #00ffcc;
+  word-break: break-all;
+}
+
+.copy-btn, .generate-btn {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.copy-btn {
+  background: #00ccaa;
+  color: white;
+}
+
+.generate-btn {
+  background: #00ffcc;
+  color: #000;
+  font-size: 1.25rem;
+}
+
+.copy-btn:hover, .generate-btn:hover {
+  transform: translateY(-3px);
+}
+
+.options {
+  margin: 25px 0;
+}
+
+label {
+  display: block;
+  margin: 14px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #00ffcc;
+  margin: 10px 0 20px 0;
+}
+
+.value {
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+.strength {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.15rem;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 35px;
+  color: #888;
+  font-size: 0.95rem;
+}
